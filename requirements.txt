@@ -1,0 +1,10 @@
+ipykernel==7.2.0
+jupyterlab==4.5.6
+langchain==1.2.12
+langchain-openai==1.1.11
+openai==2.28.0
+python-dotenv==1.2.2
+elevenlabs
+dotenv
+pillow
+langchain_community
